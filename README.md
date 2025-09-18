@@ -1,6 +1,6 @@
 # Linkin-park-
 Site sobre a banda de numetal Linkin park 
-<!DOCTYPE html>
+        <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
@@ -190,3 +190,4 @@ Site sobre a banda de numetal Linkin park
     </script>
 </body>
 </html>
+
